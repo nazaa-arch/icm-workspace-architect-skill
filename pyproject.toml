@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icm-workspace-architect"
+version = "0.1.0"
+description = "ICM Workspace Architect skill and context-first workflow planner (Python stdlib + Next.js planner)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Muhammad Naza Firmansyah" }
+]
+dependencies = []
+
+[project.scripts]
+icm-architect = "icm_architect.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["icm_architect*"]
