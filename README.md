@@ -1,5 +1,7 @@
 # ICM Workspace Architect Skill & Planner
 
+[![CI](https://github.com/nazaa-arch/icm-workspace-architect-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/icm-workspace-architect-skill/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 An **ICM (Interpreted Context Methodology)** agent skill, zero-dependency Python CLI, and Next.js interactive planner for designing **context-first coding workflows** before writing implementation code.
 
 Inspired by the context-first engineering movement (`RinDig/icm-architect`), this repository helps developers and AI coding agents prevent **context rot**, token budget overflows, and architectural drift by organizing workspaces into layered context nodes and isolated execution stages.
